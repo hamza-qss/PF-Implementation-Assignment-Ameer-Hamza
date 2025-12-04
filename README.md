@@ -1,4 +1,4 @@
-## PF-Implementation-Assignment-Muhammad-Wali
+## PF-Implementation-Assignment-Ameer-Hamza
 
  ## 1. Introduction
 
@@ -9,8 +9,8 @@ This repository contains the implementation of **30 Programming Fundamentals (PF
 ## 2. Student Information
 
 
- **Name** Muhammad Wali
- **Roll Number** 25014119-032
+ **Name** Ameer Hamza
+ **Roll Number** 25014119-109
 
 
 ## 3. List of Implemented Programs (30 Tasks)
@@ -108,7 +108,7 @@ File Location: Program_30/program_30.cpp
 
 ## 4. How to Run the Programs
 
-To run the programs, navigate to the respective directory (`PF-Implementation-Assignment-Muhammad-Wali/Program_XX/`) in your terminal.
+To run the programs, navigate to the respective directory (`PF-Implementation-Assignment-Ameer-Hamza/Program_XX/`) in your terminal.
 
 Ensure you have a C/C++ compiler (like GCC or g++) installed. You must first compile the source code, then run the executable.
 
